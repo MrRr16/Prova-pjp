@@ -1,0 +1,28 @@
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+<script>
+    function senhacorreta() {
+    let senha = document.getElementById("senha").value;
+    if (senha == "1234") {
+    document.getElementById("resultado").innerHTML = 
+    "Cofre aberto";
+    }else if 
+    (senha == ""){ 
+    document.getElementById("resultado").innerHTML = 
+"Digite uma senha";        
+     } else {
+document.getElementById("resultado").innerHTML = 
+"Senha incorreta";    
+    }
+}
+
+  
+</script>
+<input id="senha" type="password"  placeholder="Digite a senha">
+<button onclick="senhacorreta()">Clique aqui</button>   
+<div id="resultado"></div>    
+</body>
+</html>

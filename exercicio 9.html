@@ -1,0 +1,29 @@
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+<script>
+    function participacao() {
+    let idade = Number(document.getElementById("idade").value);
+    let acompanhada = document.getElementById("acompanhada").value;
+    if (idade >= "16" && idade <= "17" && acompanhada == "sim") {
+    document.getElementById("resultado").innerHTML = 
+    "Pasagem liberado!";         
+    } else if
+    (idade >= "18"){
+    document.getElementById("resultado").innerHTML = 
+    "Passagem liberado!";  
+    } else {
+document.getElementById("resultado").innerHTML = 
+"Passagem nao liberado"                    
+}
+}
+  
+</script>
+<input id="idade" type="number"  placeholder="Digite a idade">
+<input id="acompanhada" placeholder="esta acompanhada?">
+<button onclick="participacao()">Clique aqui</button>   
+<div id="resultado"></div>    
+</body>
+</html>

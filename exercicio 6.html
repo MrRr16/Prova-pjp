@@ -1,0 +1,22 @@
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+<script>
+    function senhacorreta() {
+    let senha = document.getElementById("senha").value;
+    if (senha == "ouro") {
+    document.getElementById("resultado").innerHTML = 
+    "Tesouro liberado!";         
+    } else {
+(alert ("Digite a senha correta"));  
+    }
+}
+  
+</script>
+<input id="senha" type="password"  placeholder="Digite a senha">
+<button onclick="senhacorreta()">Clique aqui</button>   
+<div id="resultado"></div>    
+</body>
+</html>

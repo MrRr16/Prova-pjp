@@ -1,0 +1,24 @@
+
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+<script>
+    function compradesconto() {
+    let valor = Number(document.getElementById("valor").value);
+    if (valor > "100") {
+    document.getElementById("resultado").innerHTML =
+    "Você ganhou desconto!";         
+    } else {
+document.getElementById("resultado").innerHTML = 
+"Compra sem desconto";    
+    }
+}
+  
+</script>
+<input id="valor" type="number" placeholder="Digite o valor">
+<button onclick="compradesconto()">Clique aqui</button>   
+<div id="resultado"></div>    
+</body>
+</html>

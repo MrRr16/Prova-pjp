@@ -1,0 +1,24 @@
+
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+<script>
+    function idadeusuario() {
+    let idade = document.getElementById("idade").value;
+    if (idade >= "18") {
+    document.getElementById("resultado").innerHTML = 
+    "Pode entrar!";         
+    } else {
+document.getElementById("resultado").innerHTML = 
+"Não pode entrar";    
+    }
+}
+  
+</script>
+<input id="idade" type="number"   placeholder="Digite sua idade">
+<button onclick="idadeusuario()">Clique aqui</button>   
+<div id="resultado"></div>    
+</body>
+</html>

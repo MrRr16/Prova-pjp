@@ -1,0 +1,24 @@
+
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+<script>
+    function palavrasecreta() {
+    let palavra = document.getElementById("palavra").value;
+    if (palavra == "fogo") {
+    document.getElementById("resultado").innerHTML = 
+    "Voce passa!";         
+    } else {
+document.getElementById("resultado").innerHTML = 
+"Ponte bloqueada";    
+    }
+}
+  
+</script>
+<input id="palavra"  placeholder="Digite a palavra">
+<button onclick="palavrasecreta()">Clique aqui</button>   
+<div id="resultado"></div>    
+</body>
+</html>

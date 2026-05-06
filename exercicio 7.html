@@ -1,0 +1,25 @@
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+<script>
+    function participacao() {
+    let idade = Number(document.getElementById("idade").value);
+    let espada = document.getElementById("espada").value;
+    if (idade >= "16" && espada == "sim") {
+    document.getElementById("resultado").innerHTML = 
+    "Pode participar no torneio!";         
+    } else {
+document.getElementById("resultado").innerHTML = 
+"Não pode participar"                    
+}
+}
+  
+</script>
+<input id="idade" type="number"  placeholder="Digite a idade">
+<input id="espada"  placeholder="Você tem espada?">
+<button onclick="participacao()">Clique aqui</button>   
+<div id="resultado"></div>    
+</body>
+</html>
